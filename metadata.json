@@ -1,0 +1,6 @@
+{
+  "name": "URBAN STRIKE",
+  "description": "Offline 3D urban first-person shooter with headshot-only tactical combat, 5 weapons, 500m city map, and unlimited boss progression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
